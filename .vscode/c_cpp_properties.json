@@ -1,0 +1,25 @@
+{
+    "configurations": [
+        {
+            "name": "Win32",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "C:\\Arduino15\\packages\\esp32\\hardware\\esp32\\**",
+                "C:\\Arduino15\\packages\\esp32\\tools\\xtensa-esp32-elf-gcc\\**\\xtensa-esp32-elf\\include\\**",
+                "C:\\Program Files (x86)\\Arduino\\tools\\**",
+                "C:\\Program Files (x86)\\Arduino\\hardware\\**",
+                "C:\\Users\\bruno\\Documents\\Arduino\\libraries\\**"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE"
+            ],
+            "compilerPath": "C:/Arduino15/packages/esp32/tools/xtensa-esp32-elf-gcc/**/bin/xtensa-esp32-elf-gcc.exe",
+            "cStandard": "c11",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "msvc-x64"
+        }
+    ],
+    "version": 4
+}
